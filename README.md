@@ -1,6 +1,7 @@
 # Qwen3-8B on two Tesla T4 GPUs
 
 **Public score +29.1 · Accuracy 75.0% · 0 errors in 513 requests**
+[Kaggle notebook with benchmark output](https://www.kaggle.com/code/alexandershelkoplyas/qwen3-8b-inference-optimization-on-2x-t4)
 
 The final GPTQ INT8 run beat the published FP16 reference in all four workloads. I chose it over the faster AWQ INT4 setup because AWQ used the entire accuracy allowance in its paired test. INT8 was just one answer behind FP16 in its own paired test.
 
